@@ -1,5 +1,7 @@
+import { SignupForm } from "@/components/features/auth/user/auth.user-main";
+
 const RegistrationPage = () => {
-  return <div>RegistrationPage</div>;
+  return <SignupForm />;
 };
 
 export default RegistrationPage;

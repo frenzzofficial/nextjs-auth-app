@@ -64,20 +64,20 @@ const buildForm = ({
 // 🔹 Auth Form Registry
 const AuthUserForm: AuthFormType = {
   signin: buildForm({
-    title: "Sign In",
+    title: "Log In",
     description: "Please fill in the following information",
     icon: "User",
     formInputs: ["email", "password", "remember"],
     submit: { label: "Sign In", onSubmitLabel: "Signing In" },
-    referTo: { link: "signup", label: "Don't have an account?" },
+    referTo: { link: "register", label: "Don't have an account?" },
   }),
   signup: buildForm({
-    title: "Sign Up",
+    title: "Register page",
     description: "Please fill in the following information",
     icon: "UserPlus",
     formInputs: ["fullname", "email", "password", "confirmPassword", "terms"],
     submit: { label: "Sign Up", onSubmitLabel: "Signing Up" },
-    referTo: { link: "signin", label: "Already have an account?" },
+    referTo: { link: "login", label: "Already have an account?" },
   }),
   forgetPassword: buildForm({
     title: "Forgot Password",

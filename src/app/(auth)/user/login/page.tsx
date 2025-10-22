@@ -1,5 +1,7 @@
+import { SigninForm } from "@/components/features/auth/user/auth.user-main";
+
 const LoginPage = () => {
-  return <div>LoginPage</div>;
+  return <SigninForm />;
 };
 
 export default LoginPage;
